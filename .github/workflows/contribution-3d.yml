@@ -9,8 +9,8 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v5
-      - uses: yoshi389111/github-profile-3d-contrib@0.7.1
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      - uses: yoshi389111/github-profile-3d-contrib@fd54cf20784ed9a86dc7be48bb5eb1f74e92b4f8 # 0.7.1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: m4stanuj
@@ -18,6 +18,10 @@ jobs:
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
-          git add -A
-          git diff --quiet && git diff --staged --quiet || git commit -m "Update 3D contribution calendar"
+          assets=':(glob)profile-3d-contrib/profile-*.svg'
+          git add -A -- "$assets"
+          if git diff --cached --quiet -- "$assets"; then
+            exit 0
+          fi
+          git commit --only -m "Update 3D contribution calendar" -- "$assets"
           git push
