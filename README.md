@@ -1,4 +1,4 @@
-﻿# M4ST / Anuj
+# M4ST / Anuj
 
 <p align="center">
   <a href="https://github.com/m4stanuj">
@@ -15,15 +15,16 @@
 <p align="center">
   <a href="https://in.linkedin.com/in/mast-anuj"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://x.com/m4stanuj"><img src="https://img.shields.io/badge/X-111111?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter" /></a>
-  <a href="mailto:mast.jarvis@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://m4st.vercel.app"><img src="https://img.shields.io/badge/Portfolio-m4st.vercel.app-58A6FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:m4stanuj@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://m4st-anuj.pages.dev"><img src="https://img.shields.io/badge/Flagship_Site-m4st--anuj.pages.dev-E06D3B?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Flagship Authority Site" /></a>
+  <a href="https://m4stanujgithubio.vercel.app"><img src="https://img.shields.io/badge/Studio_Mirror-Vercel-58A6FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Low_VRAM-4--8GB_GPU_Ready-00FF9D?style=flat-square" alt="Low VRAM Compatible" />
-  <img src="https://img.shields.io/badge/Local_first-INR_0_per_month-3B82F6?style=flat-square" alt="Local first" />
-  <img src="https://img.shields.io/badge/21_MCP_servers-91_tools-8B5CF6?style=flat-square" alt="MCP stack" />
-  <img src="https://img.shields.io/badge/11_LLM_providers-fallback_router-F97316?style=flat-square" alt="LLM routing" />
+  <img src="https://img.shields.io/badge/Zero_VRAM-Cloud_Routed_AI-00FF9D?style=flat-square" alt="Zero VRAM Cloud Routed" />
+  <img src="https://img.shields.io/badge/Oracle_VM_%2B_GCP-Live_Infra-3B82F6?style=flat-square" alt="Oracle + GCP" />
+  <img src="https://img.shields.io/badge/19_MCP_servers-128_skills-8B5CF6?style=flat-square" alt="MCP stack" />
+  <img src="https://img.shields.io/badge/Multi_Provider-LLM_router-F97316?style=flat-square" alt="LLM routing" />
 </p>
 
 ---
@@ -44,7 +45,7 @@ Public build notes: [DEVLOG.md](DEVLOG.md) · [CONTRIBUTION_SPRINT.md](CONTRIBUT
 <table>
   <tr>
     <td width="33%"><b>Agent Infrastructure</b><br/>MCP servers, memory layers, tool routers, schedulers, fallback chains, and workspace automation.</td>
-    <td width="33%"><b>Local AI Systems</b><br/>Ollama, Qwen-style local models, ChromaDB cache, voice/vision utilities, and offline fallback design.</td>
+    <td width="33%"><b>Cloud-Routed AI Systems</b><br/>DeepMind, NVIDIA NIM, Groq, semantic TF-IDF/Chroma cache, and 0.0 GB local VRAM overhead.</td>
     <td width="33%"><b>Security Automation</b><br/>Authorized OSINT, recon pipelines, Nmap/Shodan/Nuclei workflows, browser testing, and CEH-aligned methodology.</td>
   </tr>
 </table>
@@ -59,12 +60,12 @@ Public build notes: [DEVLOG.md](DEVLOG.md) · [CONTRIBUTION_SPRINT.md](CONTRIBUT
     <td width="40%" valign="top">
       <h3>Core Numbers</h3>
       <p>
-        <img src="https://img.shields.io/badge/21-MCP_servers-00FF9D?style=flat-square" alt="21 MCP servers" />
-        <img src="https://img.shields.io/badge/91-tool_interfaces-3B82F6?style=flat-square" alt="91 tool interfaces" />
-        <img src="https://img.shields.io/badge/11-LLM_providers-8B5CF6?style=flat-square" alt="11 LLM providers" />
-        <img src="https://img.shields.io/badge/28-agent_skills-F97316?style=flat-square" alt="28 agent skills" />
+        <img src="https://img.shields.io/badge/19-MCP_servers-00FF9D?style=flat-square" alt="19 MCP servers" />
+        <img src="https://img.shields.io/badge/128-agent_skills-3B82F6?style=flat-square" alt="128 agent skills" />
+        <img src="https://img.shields.io/badge/Zero_VRAM-Cloud_Routed-8B5CF6?style=flat-square" alt="Zero VRAM" />
+        <img src="https://img.shields.io/badge/Oracle_%2B_GCP-Production-F97316?style=flat-square" alt="Oracle + GCP" />
       </p>
-      <p><b>Hardware target:</b> Consumer-grade hardware, local fallback ready.</p>
+      <p><b>Architecture target:</b> Oracle Cloud + GCP BigQuery + consumer workstation with 0.0 GB local model bloat.</p>
     </td>
   </tr>
 </table>
@@ -85,7 +86,7 @@ graph TD
     A --> A1["OpenCode, Cursor, VS Code, Windsurf"]
     A --> A2["MCP server hub"]
     B --> B1["Cloud provider routes"]
-    B --> B2["Local Ollama fallback"]
+    B --> B2["NVIDIA NIM & DeepMind fallback"]
     C --> C1["ChromaDB semantic memory"]
     C --> C2["SQLite task ledger"]
     D --> D1["Playwright browser control"]
@@ -172,7 +173,7 @@ graph TD
         <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
         <img src="https://img.shields.io/badge/Whisper_STT-74AA9C?style=flat-square&logo=openai&logoColor=white" alt="Whisper STT" />
       </p>
-      <p><b>Model routes:</b> Groq, Cerebras, Gemini, DeepSeek, Kimi K2, Qwen/Qwen-Coder, Together AI, Sarvam-M, Nemotron, and local Ollama fallback.</p>
+      <p><b>Model routes:</b> Groq, NVIDIA NIM, Gemini, DeepSeek, Kimi K2, OpenRouter, and semantic cache failover.</p>
     </td>
   </tr>
   <tr>
@@ -241,15 +242,18 @@ graph TD
 ## Contact Protocol
 
 ```text
-Open to: AI automation work, MCP integrations, OSINT tooling, agent workflows, and serious open-source collaboration.
-Best fit: practical systems that need to run locally, cheaply, and reliably.
-Preferred contact: email or LinkedIn DM.
+Available for Commercial Sprints & Engineering Retainers:
+- AI Agent & Custom MCP Toolchain Integration ($750 / 5-day sprint)
+- High-Craft Web Engineering + Technical SEO Recovery ($950 / 7-day sprint)
+- Scoped Security Recon & Workflow Automation Harnesses ($1,200+)
+Direct Contact: m4stanuj@gmail.com | https://m4st-anuj.pages.dev | https://m4stanujgithubio.vercel.app
 ```
 
 <p align="center">
-  <a href="mailto:mast.jarvis@gmail.com"><img src="https://img.shields.io/badge/Initiate_Comms-00FF9D?style=for-the-badge&logo=minutemailer&logoColor=black" alt="Email" /></a>
+  <a href="mailto:m4stanuj@gmail.com"><img src="https://img.shields.io/badge/Hire_For_Sprint-00FF9D?style=for-the-badge&logo=minutemailer&logoColor=black" alt="Email" /></a>
   <a href="https://in.linkedin.com/in/mast-anuj"><img src="https://img.shields.io/badge/Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://m4st.vercel.app"><img src="https://img.shields.io/badge/Portfolio-m4st.vercel.app-58A6FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://m4st-anuj.pages.dev"><img src="https://img.shields.io/badge/Flagship_Site-m4st--anuj.pages.dev-E06D3B?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Flagship Authority Site" /></a>
+  <a href="https://m4stanujgithubio.vercel.app"><img src="https://img.shields.io/badge/Studio_Mirror-Vercel-58A6FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:00FF9D,100:3B82F6&height=90&section=footer" width="100%" alt="Footer wave" />
