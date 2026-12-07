@@ -2,13 +2,13 @@
 
 <p align="center">
   <a href="https://github.com/m4stanuj">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:00FF9D,100:3B82F6&height=220&section=header&text=M4ST&fontSize=88&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Solo%20AI%20Systems%20Architect%20%7C%20Local-first%20Agent%20Infrastructure&descAlignY=56&descSize=16&descColor=8B9BB4" alt="M4ST header" />
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:00FF9D,100:3B82F6&height=220&section=header&text=M4ST&fontSize=88&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Mast%20Anuj%20%7C%20Self-taught%20AI%20systems%20builder&descAlignY=56&descSize=16&descColor=8B9BB4" alt="M4ST · Mast Anuj, self-taught AI systems builder" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=00FF9D&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=118&lines=%24+whoami;Anuj+%2F+M4ST+-+AI+systems+architect+from+UP%2C+India;%24+mission;Build+zero-cost+autonomous+agent+systems+on+consumer+hardware;%24+stack;MCP+servers+%2B+LLM+routing+%2B+memory+%2B+OSINT+automation" alt="M4ST typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=00FF9D&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=118&lines=%24+whoami;Mast+Anuj+%2F+M4ST+%7C+Self-taught+builder;%24+what+i+build;AI+tools%2C+web+experiments%2C+and+editing+workflows" alt="M4ST typing intro" />
   </a>
 </p>
 
@@ -23,22 +23,23 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Zero_VRAM-Cloud_Routed_AI-00FF9D?style=flat-square" alt="Zero VRAM Cloud Routed" />
   <img src="https://img.shields.io/badge/Oracle_VM_%2B_GCP-Live_Infra-3B82F6?style=flat-square" alt="Oracle + GCP" />
-  <img src="https://img.shields.io/badge/19_MCP_servers-128_skills-8B5CF6?style=flat-square" alt="MCP stack" />
+  <img src="https://img.shields.io/badge/MCP-Developer_Tooling-8B5CF6?style=flat-square" alt="MCP stack" />
   <img src="https://img.shields.io/badge/Multi_Provider-LLM_router-F97316?style=flat-square" alt="LLM routing" />
 </p>
 
 ---
 
-## Signal
+## About me
 
-I build practical AI systems that survive real constraints: limited VRAM, free-tier APIs, Windows/Kali workflows, messy browser automation, and tools that need to keep working after the demo.
+I'm **Mast Anuj**, a self-taught AI systems builder and BCA student. I started by getting agent workflows to run on the Windows machine I already had. When a free API hit its limit halfway through a task, I wanted the workflow to pick up where it left off. That got me interested in model routing, local tooling, and making failures easier to diagnose.
+
+I also build for the screen. I use portfolio experiments to see which layouts make technical work easier to understand, and I use contact sheets in video editing to spot bad crops and captions before export.
 
 ## Current Focus
 
-- Shipping the **M4ST** ecosystem as local-first AI operator infrastructure.
-- Improving repo trust surfaces: security policies, contribution docs, safer demos, and reproducible setup.
-- Building daily, useful GitHub streaks through real docs, tests, examples, CI, and demo upgrades.
-- Keeping security/OSINT work authorized-only, defensive, and scope-gated.
+- Make agent tooling easier to set up across editors and coding assistants.
+- Make model fallbacks and configuration changes easier to test and debug.
+- Show work with runnable examples, real clips, and build notes that explain what changed.
 
 Public build notes: [DEVLOG.md](DEVLOG.md) · [CONTRIBUTION_SPRINT.md](CONTRIBUTION_SPRINT.md)
 
@@ -60,8 +61,8 @@ Public build notes: [DEVLOG.md](DEVLOG.md) · [CONTRIBUTION_SPRINT.md](CONTRIBUT
     <td width="40%" valign="top">
       <h3>Core Numbers</h3>
       <p>
-        <img src="https://img.shields.io/badge/19-MCP_servers-00FF9D?style=flat-square" alt="19 MCP servers" />
-        <img src="https://img.shields.io/badge/128-agent_skills-3B82F6?style=flat-square" alt="128 agent skills" />
+        <img src="https://img.shields.io/badge/21-MCP_servers-00FF9D?style=flat-square" alt="21 MCP servers" />
+        <img src="https://img.shields.io/badge/28-agent_skills-3B82F6?style=flat-square" alt="28 agent skills" />
         <img src="https://img.shields.io/badge/Zero_VRAM-Cloud_Routed-8B5CF6?style=flat-square" alt="Zero VRAM" />
         <img src="https://img.shields.io/badge/Oracle_%2B_GCP-Production-F97316?style=flat-square" alt="Oracle + GCP" />
       </p>
@@ -135,6 +136,24 @@ graph TD
     </td>
   </tr>
 </table>
+
+**Start here:** [KairoCut video demos](https://github.com/m4stanuj/kairocut#watch-the-demos) · [MAST LLM Router](https://github.com/m4stanuj/mast-llm-router) · [Web design experiments](https://github.com/m4stanuj/mast-designs)
+
+<details>
+<summary>More projects and experiments</summary>
+
+| Project | What I worked on |
+| --- | --- |
+| [KairoCut](https://github.com/m4stanuj/kairocut) | Audio cues, captions, and visual checks before video export. |
+| [MAST LLM Router](https://github.com/m4stanuj/mast-llm-router) | Model routing across rate limits and provider failures. |
+| [M4STCLAW](https://github.com/m4stanuj/M4STCLAW) | Agent workflows with model routing, memory, and a local API. |
+| [Semantic Cache Engine](https://github.com/m4stanuj/semantic-cache-engine) | Response reuse for similar prompts. |
+| [WTF M4ST](https://github.com/m4stanuj/wtf-m4st) | Self-hosted agent infrastructure on a Windows workstation. |
+| [MAST Designs](https://github.com/m4stanuj/mast-designs) | Portfolio prototypes that explore different layouts and visual styles. |
+| [Smart GitHub + Vercel](https://github.com/m4stanuj/smart-github-vercel-app) | A small experiment with deployment and search metadata. |
+| [East Blue Archive](https://github.com/m4stanuj/onepiece-eastblue) | A fan site organized around a poster archive. |
+
+</details>
 
 <p align="center">
   <a href="https://github.com/m4stanuj/MAST"><img src="https://github-readme-stats.vercel.app/api/pin/?username=m4stanuj&repo=MAST&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00FF9D&text_color=8B9BB4&icon_color=3B82F6" alt="MAST pinned repo" /></a>
