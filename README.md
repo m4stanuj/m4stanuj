@@ -256,23 +256,4 @@ graph TD
   </picture>
 </p>
 
----
-
-## Contact Protocol
-
-```text
-Available for Commercial Sprints & Engineering Retainers:
-- AI Agent & Custom MCP Toolchain Integration ($750 / 5-day sprint)
-- High-Craft Web Engineering + Technical SEO Recovery ($950 / 7-day sprint)
-- Scoped Security Recon & Workflow Automation Harnesses ($1,200+)
-Direct Contact: m4stanuj@gmail.com | https://mast-anuj.pages.dev | https://m4stanujgithubio.vercel.app
-```
-
-<p align="center">
-  <a href="mailto:m4stanuj@gmail.com"><img src="https://img.shields.io/badge/Hire_For_Sprint-00FF9D?style=for-the-badge&logo=minutemailer&logoColor=black" alt="Email" /></a>
-  <a href="https://in.linkedin.com/in/mast-anuj"><img src="https://img.shields.io/badge/Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://mast-anuj.pages.dev"><img src="https://img.shields.io/badge/Flagship_Site-mast--anuj.pages.dev-E06D3B?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Flagship Authority Site" /></a>
-  <a href="https://m4stanujgithubio.vercel.app"><img src="https://img.shields.io/badge/Studio_Mirror-Vercel-58A6FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-</p>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:00FF9D,100:3B82F6&height=90&section=footer" width="100%" alt="Footer wave" />
