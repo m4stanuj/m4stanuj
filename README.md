@@ -13,18 +13,10 @@
 </p>
 
 <p align="center">
-  <a href="https://in.linkedin.com/in/mast-anuj"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://x.com/m4stanuj"><img src="https://img.shields.io/badge/X-111111?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter" /></a>
-  <a href="mailto:m4stanuj@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://mast-anuj.pages.dev"><img src="https://img.shields.io/badge/Flagship_Site-mast--anuj.pages.dev-E06D3B?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Flagship Authority Site" /></a>
-  <a href="https://m4stanujgithubio.vercel.app"><img src="https://img.shields.io/badge/Studio_Mirror-Vercel-58A6FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Zero_VRAM-Cloud_Routed_AI-00FF9D?style=flat-square" alt="Zero VRAM Cloud Routed" />
-  <img src="https://img.shields.io/badge/Oracle_VM_%2B_GCP-Live_Infra-3B82F6?style=flat-square" alt="Oracle + GCP" />
-  <img src="https://img.shields.io/badge/MCP-Developer_Tooling-8B5CF6?style=flat-square" alt="MCP stack" />
-  <img src="https://img.shields.io/badge/Multi_Provider-LLM_router-F97316?style=flat-square" alt="LLM routing" />
+  <img src="https://img.shields.io/badge/Architecture-Zero--Local--VRAM_%C2%B7_M4ST_v9-CF9F62?style=flat-square" alt="Zero Local VRAM M4ST v9" />
+  <img src="https://img.shields.io/badge/Flagship_Realms-4_Core_Systems-9B83C7?style=flat-square" alt="4 Core Systems" />
+  <img src="https://img.shields.io/badge/MCP_Ecosystem-20_Servers_%C2%B7_28_Skills-6EB6A4?style=flat-square" alt="20 MCP Servers and 28 Skills" />
+  <img src="https://img.shields.io/badge/Infra-Oracle_VM_%2B_GCP_BigQuery-D88A72?style=flat-square" alt="Oracle VM and GCP" />
 </p>
 
 ---
@@ -73,29 +65,106 @@ Public build notes: [DEVLOG.md](DEVLOG.md) · [CONTRIBUTION_SPRINT.md](CONTRIBUT
 
 ---
 
-## MAST Ecosystem Map
+## Flagship Universe Realms
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center"><a href="https://github.com/m4stanuj/MAST">01 · MAST — The Genesis Citadel</a></h3>
+      <p align="center"><a href="https://github.com/m4stanuj/MAST"><img src="./assets/mast-demo.gif" width="100%" alt="MAST orbital 6-host bootstrapper studio GIF" /></a></p>
+      <p>Universal cross-platform bootstrapper injecting <b>20 runnable MCP servers</b>, <b>28 skills</b>, <b>14 bridge modules</b>, and <b>11 free-first routing chains</b> across Antigravity, Claude Code, OpenCode, Gemini CLI, Cursor, and Codex with automatic <code>*.mast.bak</code> backups.</p>
+      <p align="center"><code>Python</code> <code>FastMCP</code> <code>6 Host Adapters</code> <code>SMART_KEY</code></p>
+      <p align="center"><a href="https://github.com/m4stanuj/MAST">Repository</a> · <a href="https://github.com/m4stanuj/MAST/blob/main/bootstrap.py">bootstrap.py</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center"><a href="https://github.com/m4stanuj/M4STCLAW">02 · M4STCLAW v3.6 — Agent Mesh OS</a></h3>
+      <p align="center"><a href="https://github.com/m4stanuj/M4STCLAW"><img src="./assets/m4stclaw-mesh-demo.gif" width="100%" alt="M4STCLAW autonomous agent mesh studio GIF" /></a></p>
+      <p>Local FastAPI + <b>20-tool FastMCP</b> orchestration system combining 9 word-boundary task chains, Jaccard semantic cache + Working/Episodic/Semantic 3-tier memory, Scrapling anti-bot extraction, and a cyclic <code>Coder -> Auditor -> Tester</code> mesh.</p>
+      <p align="center"><code>FastAPI</code> <code>FastMCP</code> <code>Scrapling</code> <code>27 Pytest Checks</code></p>
+      <p align="center"><a href="https://github.com/m4stanuj/M4STCLAW">Repository</a> · <a href="https://github.com/m4stanuj/M4STCLAW/blob/main/docs/ARCHITECTURE.md">Architecture</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center"><a href="https://github.com/m4stanuj/kairocut">03 · KairoCut — The Creative Dimension</a></h3>
+      <p align="center"><a href="https://github.com/m4stanuj/kairocut"><img src="./assets/kairocut-demo.gif" width="100%" alt="KairoCut NLE multi-track showcase GIF" /></a></p>
+      <p><b>Cut on the cue. Check the frame.</b> Deterministic FFmpeg/FFprobe media tools exposed via FastMCP and Python CLI: beat/onset detection, dead-air trimming, 9:16 safe-zone captions, and visual pre-export contact sheets.</p>
+      <p align="center"><code>FFmpeg</code> <code>FastMCP</code> <code>Librosa/Onsets</code> <code>9:16 Safe-Zone</code></p>
+      <p align="center"><a href="https://github.com/m4stanuj/kairocut">Repository</a> · <a href="https://github.com/m4stanuj/kairocut/tree/main/demo/showcase">MIT Showcase Renders</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center"><a href="https://github.com/m4stanuj/mast-llm-router">04 · MAST LLM Router — Neural Highway</a></h3>
+      <p align="center"><a href="https://github.com/m4stanuj/mast-llm-router"><img src="./assets/router-waterfall-demo.gif" width="100%" alt="MAST LLM Router waterfall gateway GIF" /></a></p>
+      <p>OpenAI-compatible FastAPI gateway (<code>/v1/chat/completions</code>) with zero Redis or Docker overhead. Normalized SHA-256 caching across L1 In-Memory LRU + L2 SQLite WAL before cascading through Groq, Gemini, NVIDIA NIM, DeepSeek, and OpenRouter.</p>
+      <p align="center"><code>FastAPI</code> <code>SQLite WAL</code> <code>HTTP 429 Failover</code> <code>OpenAI SDK</code></p>
+      <p align="center"><a href="https://github.com/m4stanuj/mast-llm-router">Repository</a> · <a href="https://github.com/m4stanuj/mast-llm-router/blob/main/app/router.py">Waterfall Engine</a></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Companion Production Modules
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center"><a href="https://github.com/m4stanuj/cai-osint">cai-osint — Scope-Gated Security MCP</a></h3>
+      <p align="center"><a href="https://github.com/m4stanuj/cai-osint"><img src="./assets/cai-recon-demo.gif" width="100%" alt="cai-osint scope radar and security pipeline GIF" /></a></p>
+      <p>Authorized-only passive DNS/SPF/DMARC reconnaissance, TLS validity checks, rate-limited port scanning, 7-header HTTP posture analysis, CVSS-aligned risk scoring, and Markdown audit reporting.</p>
+      <p align="center"><code>OSINT</code> <code>TLS Audit</code> <code>Security Headers</code> <code>FastMCP</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center"><a href="https://github.com/m4stanuj/openwork">OpenWork — Universal MCP Sync CLI</a></h3>
+      <p align="center"><a href="https://github.com/m4stanuj/openwork"><img src="./assets/openwork-sync-demo.gif" width="100%" alt="OpenWork MCP control plane sync GIF" /></a></p>
+      <p>Zero-dependency Node.js CLI compiling a single master <code>openwork.json</code> with <code>.env</code> secret interpolation into Claude Desktop, Cursor, and Windsurf configs with live diff inspection.</p>
+      <p align="center"><code>Node.js</code> <code>JSON-RPC</code> <code>Zero Deps</code> <code>IDE Sync</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center"><a href="https://github.com/m4stanuj/LeadSniper">LeadSniper — Review-First Signal Engine</a></h3>
+      <p align="center"><a href="https://github.com/m4stanuj/LeadSniper"><img src="./assets/leadsniper-pipeline-demo.gif" width="100%" alt="LeadSniper B2B signal scoring pipeline GIF" /></a></p>
+      <p>Public-signal collection, entity normalization, ICP evidence scoring, and interactive human-approved review queue before CSV/JSON export.</p>
+      <p align="center"><code>Signal Triage</code> <code>ICP Scoring</code> <code>Review Queue</code> <code>Python</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center"><a href="https://github.com/m4stanuj/semantic-cache-engine">semantic-cache-engine — Vector Reuse Layer</a></h3>
+      <p align="center"><a href="https://github.com/m4stanuj/semantic-cache-engine"><img src="./assets/cache-similarity-demo.gif" width="100%" alt="semantic-cache-engine cosine match GIF" /></a></p>
+      <p>Embedding similarity cache built for LLM workflows to short-circuit semantically equivalent prompts cleanly above configurable cosine thresholds (<code>0.85</code> default).</p>
+      <p align="center"><code>ChromaDB</code> <code>Cosine Reuse</code> <code>TTL Eviction</code> <code>Python 3.11+</code></p>
+    </td>
+  </tr>
+</table>
+
+### Infrastructure & Operator Extensions
+
+| Repository | Role | Stack |
+|---|---|---|
+| [**M4ST-XBridge**](https://github.com/m4stanuj/M4ST-XBridge) | Cross-runtime bridge and routing layer connecting local agent tools, CLI utilities, and cloud endpoints | `Python` `MCP` `HTTP/CLI` |
+| [**m4st-jarvis**](https://github.com/m4stanuj/m4st-jarvis) | Autonomous 24/7 operator assistant with Telegram bot control, scheduled recon, and voice/telemetry reporting | `Python` `Telegram` `Oracle VM` |
+| [**m4st-harness**](https://github.com/m4stanuj/m4st-harness) | Production agent harness (v9) with quality gates, durable checkpointing, and subagent orchestration primitives | `Python` `Ruff` `Pytest` |
+| [**m4st-custom-mcp-suite**](https://github.com/m4stanuj/m4st-custom-mcp-suite) | Custom Model Context Protocol server suite for FTS5 memory, Windows UIA, cloud sandboxes, and media automation | `FastMCP` `SQLite FTS5` `UIA` |
+
+---
+
+## Ecosystem Graph
 
 ```mermaid
-graph TD
-    M["MAST v1.0"]
-    M --> A["Agent workspace"]
-    M --> B["Model layer"]
-    M --> C["Memory layer"]
-    M --> D["Automation layer"]
-    M --> E["Security layer"]
-    M --> F["Voice and vision layer"]
-    A --> A1["OpenCode, Cursor, VS Code, Windsurf"]
-    A --> A2["MCP server hub"]
-    B --> B1["Cloud provider routes"]
-    B --> B2["NVIDIA NIM & DeepMind fallback"]
-    C --> C1["ChromaDB semantic memory"]
-    C --> C2["SQLite task ledger"]
-    D --> D1["Playwright browser control"]
-    D --> D2["Scheduler and notifications"]
-    E --> E1["Authorized OSINT tooling"]
-    E --> E2["Nmap, Shodan, Nuclei workflows"]
-    F --> F1["Whisper speech input"]
-    F --> F2["OCR and screen understanding"]
+flowchart TB
+    Arch(["Mast Anuj · @m4stanuj"]) --> MAST["MAST — 20 MCPs · 28 Skills · 6 Hosts"]
+    Arch --> CLAW["M4STCLAW v3.6 — 9 Chains · 3-Tier Memory · Mesh"]
+    Arch --> KAI["KairoCut — Beats · Silence Cut · 9:16 Safe-Zone"]
+    Arch --> RTR["mast-llm-router — L1 LRU · L2 SQLite WAL · 5-Provider Waterfall"]
+
+    MAST --> OW["openwork — Master MCP Config Sync"]
+    MAST --> HAR["m4st-harness — v9 Quality & Orchestration"]
+    MAST --> MCPS["m4st-custom-mcp-suite — FTS5 · UIA · Cloud"]
+    CLAW --> CAI["cai-osint — Scope-Locked Audit MCP"]
+    CLAW --> LS["LeadSniper — Review-First Signal Pipeline"]
+    CLAW --> JRV["m4st-jarvis — 24/7 Cloud Operator"]
+    RTR --> SCE["semantic-cache-engine — Vector Lookup"]
+    RTR --> XBR["M4ST-XBridge — Cross-Runtime Bridge"]
 ```
 
 ---
@@ -246,6 +315,14 @@ graph TD
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=m4stanuj&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00FF9D&icon_color=3B82F6&text_color=8B9BB4&ring_color=00FF9D" height="170" alt="GitHub stats" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=m4stanuj&theme=github-dark-blue&hide_border=true&background=0D1117&stroke=1F293D&ring=00FF9D&fire=00FF9D&currStreakLabel=00FF9D&sideLabels=8B9BB4&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=3B82F6" height="170" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <a href="profile-3d-contrib/">
+    <img src="./profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D GitHub Contribution Graph" />
+  </a>
+  <br/>
+  <sub><a href="profile-3d-contrib/">Browse all 3D contribution themes (profile-3d-contrib/)</a></sub>
 </p>
 
 <p align="center">
