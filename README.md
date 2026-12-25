@@ -1,4 +1,4 @@
-# M4ST / Anuj
+# Mast Anuj · M4ST
 
 <p align="center">
   <a href="https://github.com/m4stanuj">
@@ -12,6 +12,26 @@
   </a>
 </p>
 
+## About me
+
+I'm **Mast Anuj**, a self-taught AI systems builder and BCA student. I started by getting agent workflows to run on the Windows machine I already had. When a free API hit its limit halfway through a task, I wanted the workflow to pick up where it left off. That got me interested in model routing, local tooling, and making failures easier to diagnose.
+
+I also build for the screen. I use portfolio experiments to see which layouts make technical work easier to understand, and I use contact sheets in video editing to spot bad crops and captions before export.
+
+## Start here
+
+| If you want to… | Try this |
+| --- | --- |
+| Run an agent locally | [M4STCLAW offline quickstart](https://github.com/m4stanuj/M4STCLAW#demos) |
+| See how I test provider failures | [Router conformance tests and cache benchmark](https://github.com/m4stanuj/mast-llm-router/pull/5) |
+| Compare video edits | [KairoCut before and after clips](https://github.com/m4stanuj/kairocut#watch-the-demos) |
+| Review project briefs offline | [LeadSniper review workflow](https://github.com/m4stanuj/LeadSniper/pull/1) |
+
+[Portfolio](https://mast-anuj.pages.dev/) · [LinkedIn](https://in.linkedin.com/in/mast-anuj) · [Build notes](DEVLOG.md)
+
+<details>
+<summary>Current focus, infrastructure and tools</summary>
+
 <p align="center">
   <img src="https://img.shields.io/badge/Architecture-Zero--Local--VRAM_%C2%B7_M4ST_v9-CF9F62?style=flat-square" alt="Zero Local VRAM M4ST v9" />
   <img src="https://img.shields.io/badge/Flagship_Realms-4_Core_Systems-9B83C7?style=flat-square" alt="4 Core Systems" />
@@ -20,12 +40,6 @@
 </p>
 
 ---
-
-## About me
-
-I'm **Mast Anuj**, a self-taught AI systems builder and BCA student. I started by getting agent workflows to run on the Windows machine I already had. When a free API hit its limit halfway through a task, I wanted the workflow to pick up where it left off. That got me interested in model routing, local tooling, and making failures easier to diagnose.
-
-I also build for the screen. I use portfolio experiments to see which layouts make technical work easier to understand, and I use contact sheets in video editing to spot bad crops and captions before export.
 
 ## Current Focus
 
@@ -65,6 +79,8 @@ Public build notes: [DEVLOG.md](DEVLOG.md) · [CONTRIBUTION_SPRINT.md](CONTRIBUT
 
 ---
 
+</details>
+
 ## Flagship Universe Realms
 
 <table width="100%">
@@ -103,6 +119,9 @@ Public build notes: [DEVLOG.md](DEVLOG.md) · [CONTRIBUTION_SPRINT.md](CONTRIBUT
 </table>
 
 ---
+
+<details>
+<summary>Companion modules, architecture and project demos</summary>
 
 ## Companion Production Modules
 
@@ -149,6 +168,8 @@ Public build notes: [DEVLOG.md](DEVLOG.md) · [CONTRIBUTION_SPRINT.md](CONTRIBUT
 ---
 
 ## Ecosystem Graph
+
+<p align="center"><img src="./assets/mast-universe-orbit.gif" width="90%" alt="M4ST ecosystem overview" /></p>
 
 ```mermaid
 flowchart TB
@@ -206,7 +227,9 @@ flowchart TB
   </tr>
 </table>
 
-**Start here:** [KairoCut video demos](https://github.com/m4stanuj/kairocut#watch-the-demos) · [MAST LLM Router](https://github.com/m4stanuj/mast-llm-router) · [Web design experiments](https://github.com/m4stanuj/mast-designs)
+</details>
+
+**Explore more** [KairoCut video demos](https://github.com/m4stanuj/kairocut#watch-the-demos) · [MAST LLM Router](https://github.com/m4stanuj/mast-llm-router) · [Web design experiments](https://github.com/m4stanuj/mast-designs)
 
 <details>
 <summary>More projects and experiments</summary>
@@ -230,6 +253,9 @@ flowchart TB
 </p>
 
 ---
+
+<details>
+<summary>Technical stack and additional capabilities</summary>
 
 ## Integrated Stack Components
 
@@ -309,6 +335,8 @@ flowchart TB
 </p>
 
 ---
+
+</details>
 
 ## GitHub Activity
 
