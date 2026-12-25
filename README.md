@@ -290,13 +290,7 @@ flowchart TB
 
 ---
 
-## GitHub Activity & Trophies
-
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=m4stanuj&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" alt="GitHub Trophies" width="96%" />
-  </a>
-</p>
+## GitHub Activity
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=m4stanuj&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00FF9D&icon_color=3B82F6&text_color=C9D1D9&ring_color=00FF9D" height="165" alt="GitHub stats" />
@@ -305,10 +299,6 @@ flowchart TB
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=m4stanuj&theme=github-dark-blue&hide_border=true&background=0D1117&stroke=1F293D&ring=00FF9D&fire=00FF9D&currStreakLabel=00FF9D&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=3B82F6" height="165" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=m4stanuj&bg_color=0D1117&color=00FF9D&line=00FF9D&point=3B82F6&area=true&area_color=00FF9D&hide_border=true&custom_title=M4ST%20Contribution%20Graph" width="100%" alt="GitHub Activity Graph" />
 </p>
 
 <p align="center">
