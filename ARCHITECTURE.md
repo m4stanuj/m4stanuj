@@ -1,6 +1,6 @@
 # 🏗️ MAST Ecosystem — System Architecture
 
-> **M4STCLAW v5 + OpenWork + EIGENT** — Unified Autonomous Agent Infrastructure
+> **M4ST AI OS v9 · M4STCLAW v3.6 · OpenWork** — Unified Autonomous Agent Infrastructure
 
 ---
 
@@ -11,20 +11,20 @@ MAST operates as a **decentralized, multi-agent Directed Acyclic Graph (DAG)**. 
 ```mermaid
 graph TB
     subgraph "🌐 GATEWAY LAYER"
-        GW["🔐 Gateway / Auth Node"]
-        MCP["📡 MCP Server Hub<br/>(21 Servers · 91 Tools)"]
+        GW["🔐 Gateway / Auth Node (M4ST-XBridge)"]
+        MCP["📡 MCP Server Hub<br/>(20 Servers · 28 Skills)"]
     end
 
     subgraph "🧠 ORCHESTRATION LAYER"
-        R{{"⚡ Router Agent<br/>(11 Task Chains)"}}
-        LB["⚖️ LLM Load Balancer<br/>(11 Providers · 56 Keys)"]
+        R{{"⚡ Router Agent<br/>(9 Task Chains)"}}
+        LB["⚖️ mast-llm-router<br/>(L1 LRU + L2 SQLite WAL · 5 Providers)"]
     end
 
     subgraph "🤖 AGENT LAYER"
-        DEV["💻 Developer Agent"]
-        SEC["🛡️ SecOps Agent"]
+        DEV["💻 Developer Agent (m4st-harness v9)"]
+        SEC["🛡️ SecOps Agent (cai-osint)"]
         LEAD["🎯 LeadSniper Engine"]
-        VOICE["🎙️ Voice Pipeline<br/>(Whisper + Kokoro)"]
+        VOICE["🎙️ Jarvis / Media<br/>(m4st-jarvis · KairoCut)"]
     end
 
     subgraph "💾 MEMORY LAYER"
@@ -67,35 +67,34 @@ graph TB
 
 | Component | Details |
 |-----------|---------|
-| **MCP Servers** | 21 custom-built Model Context Protocol servers |
-| **Tools Registered** | 91 tools across all servers |
-| **IDE Support** | Cursor, VSCode, Windsurf, OpenCode, Antigravity |
-| **Auth** | Token-based with automatic refresh |
+| **MCP Servers** | 20 custom-built Model Context Protocol servers (`m4st-custom-mcp-suite`) |
+| **Skills Registered** | 28 skills across 6 agent host adapters |
+| **IDE Support** | Antigravity, Claude Code, OpenCode, Gemini CLI, Cursor, Codex |
+| **Auth** | DPAPI / environment-scoped tokens (`openwork` `.env` interpolation) |
 
 The gateway validates incoming requests, manages session state, and routes them to the appropriate MCP server. Each MCP server exposes a specialized tool interface — from code generation to OSINT scanning.
 
 ### 2. ⚡ Router Agent & LLM Load Balancer
 
-The Router is the brain of the system. It classifies incoming tasks into one of **11 predefined task chains** and dispatches them to the appropriate specialist agent.
+The Router classifies incoming tasks into one of **9 word-boundary task chains** and dispatches them through `mast-llm-router` (L1 In-Memory LRU + L2 SQLite WAL) with **zero local VRAM** usage.
 
-**LLM Provider Matrix:**
+**LLM Provider Matrix (Free-First Cloud Waterfall):**
 
-| Provider | Model | Use Case | Fallback Priority |
-|----------|-------|----------|-------------------|
-| Groq | LLaMA 3.1 70B | High-speed reasoning | 1 |
-| Cerebras | LLaMA 3.1 70B | Groq overflow | 2 |
-| Kimi | K2 | Deep code generation | 3 |
-| Together AI | Qwen3-Coder | Code completion | 4 |
-| OpenRouter | Mixed routing | Multi-model queries | 5 |
-| Ollama (Local) | Qwen3 / Deepseek | Offline fallback | Last resort |
+| Provider | Role | Fallback Priority |
+|----------|------|-------------------|
+| Groq | High-speed reasoning | 1 |
+| Gemini | Multimodal & long-context | 2 |
+| NVIDIA NIM | Deep code & reasoning | 3 |
+| DeepSeek | Code & analysis | 4 |
+| OpenRouter | Multi-model overflow | 5 |
 
 **Routing Logic:**
 ```
-REQUEST → Classify Intent → Select Chain → Pick Provider (by latency + quota)
+REQUEST → Classify Intent → Select Chain → L1/L2 Semantic Cache Lookup
+    ↓ (cache miss)
+    Cloud Provider Waterfall (Groq → Gemini → NIM → DeepSeek → OpenRouter)
     ↓ (if 429)
-    Failover → Next Provider → Retry with exponential backoff
-    ↓ (if all providers exhausted)
-    Local LLM via Ollama → Complete task offline
+    Exponential Backoff + Next Provider Failover
 ```
 
 ### 3. 🔮 Hermes Learning Engine
@@ -114,9 +113,9 @@ This creates a **self-improving system** — the more tasks MAST completes, the 
 
 ```
 ┌─────────────────────────────────────────────┐
-│  Tier 1: Semantic Cache (ChromaDB)          │
-│  → Embedding-based similarity matching      │
-│  → Sub-12ms retrieval at 0.98 threshold     │
+│  Tier 1: Semantic Cache (semantic-cache-engine)│
+│  → Embedding / TF-IDF similarity matching   │
+│  → 0.85 default cosine threshold            │
 │  → Reduces redundant LLM calls by 40-60%   │
 ├─────────────────────────────────────────────┤
 │  Tier 2: Task Ledger (SQLite)               │
@@ -167,13 +166,13 @@ graph LR
 
 ```
 ┌─────────────────────────────────────────────┐
-│  MINIMUM VIABLE SETUP                       │
+│  MINIMUM VIABLE SETUP (ZERO-LOCAL-VRAM)       │
 │                                             │
-│  GPU: 4-8GB VRAM (any modern GPU)           │
+│  Local VRAM: 0GB required (cloud-routed)    │
 │  RAM: 16GB DDR4                             │
 │  Storage: 256GB SSD                         │
 │  OS: Linux (Ubuntu 22.04+) or Windows 11    │
-│  Runtime: Python 3.10+ · Node.js 18+        │
+│  Runtime: Python 3.11+ · Node.js 18+        │
 │  Cost: ₹0/month (all free-tier APIs)        │
 └─────────────────────────────────────────────┘
 ```

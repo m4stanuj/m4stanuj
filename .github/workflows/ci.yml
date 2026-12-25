@@ -23,10 +23,15 @@ jobs:
           required = [
               "README.md",
               "ARCHITECTURE.md",
-              "mast_operator_v3.gif",
-              "cai_recon_pipeline_v3.gif",
-              "openwork_control_plane_v3.gif",
-              "leadsniper_intent_engine_v3.gif",
+              "assets/mast-universe-orbit.gif",
+              "assets/mast-demo.gif",
+              "assets/m4stclaw-mesh-demo.gif",
+              "assets/kairocut-demo.gif",
+              "assets/router-waterfall-demo.gif",
+              "assets/cai-recon-demo.gif",
+              "assets/openwork-sync-demo.gif",
+              "assets/leadsniper-pipeline-demo.gif",
+              "assets/cache-similarity-demo.gif",
           ]
           missing = [name for name in required if not Path(name).exists()]
           if missing:
@@ -50,7 +55,17 @@ jobs:
                   raise SystemExit(f"Forbidden content in {name}: {found}")
 
           readme = Path("README.md").read_text(encoding="utf-8")
-          for asset in ["mast_operator_v3.gif", "cai_recon_pipeline_v3.gif", "openwork_control_plane_v3.gif", "leadsniper_intent_engine_v3.gif"]:
+          for asset in [
+              "assets/mast-universe-orbit.gif",
+              "assets/mast-demo.gif",
+              "assets/m4stclaw-mesh-demo.gif",
+              "assets/kairocut-demo.gif",
+              "assets/router-waterfall-demo.gif",
+              "assets/cai-recon-demo.gif",
+              "assets/openwork-sync-demo.gif",
+              "assets/leadsniper-pipeline-demo.gif",
+              "assets/cache-similarity-demo.gif",
+          ]:
               if f"./{asset}" not in readme:
                   raise SystemExit(f"README must reference ./{asset}")
 
