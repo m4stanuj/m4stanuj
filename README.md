@@ -212,6 +212,9 @@ flowchart TB
 | **Desktop & Stealth Web MCPs** | Deterministic Windows UIA (`m4st-uia`, `agent-desktop`), `Playwright`, `Scrapling`, `browser-use`, `Crawl4AI`, `Chrome DevTools` |
 | **Media & Social Bridge MCPs** | `KairoCut`, `Kdenlive`/MLT, `AutoClip`, `FFmpeg`, `Edge-TTS`/`Whisper`, Telegram/WhatsApp/X/Reddit/LinkedIn/Pinterest bridges |
 
+> [!NOTE]
+> The `53 MCPs · 150+ skills · 33 plugins` and 24/7 cloud ops reflect my private daily workstation & Oracle VM setup. The reproducible open-source subset lives publicly in [**MAST**](https://github.com/m4stanuj/MAST) (`20 MCPs · 28 skills`) and [**m4st-custom-mcp-suite**](https://github.com/m4stanuj/m4st-custom-mcp-suite).
+
 ---
 
 ## Complete Public Arsenal
