@@ -144,9 +144,6 @@ Areas   : Agents · OSINT · Video · 3D · C++</code></pre>
 
 ---
 
-<details>
-<summary>Companion modules, architecture and project demos</summary>
-
 ## Companion Production Modules
 
 <table width="100%">
