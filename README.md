@@ -169,6 +169,8 @@ Public build notes: [DEVLOG.md](DEVLOG.md) · [CONTRIBUTION_SPRINT.md](CONTRIBUT
 
 ## Ecosystem Graph
 
+<p align="center"><img src="./assets/mast-universe-orbit.gif" width="90%" alt="M4ST ecosystem overview" /></p>
+
 ```mermaid
 flowchart TB
     Arch(["Mast Anuj · @m4stanuj"]) --> MAST["MAST — 20 MCPs · 28 Skills · 6 Hosts"]
