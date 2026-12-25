@@ -10,26 +10,6 @@
   </a>
 </p>
 
-## About me
-
-I'm **Mast Anuj**, a self-taught AI systems builder and BCA student. I started by getting agent workflows to run on the Windows machine I already had. When a free API hit its limit halfway through a task, I wanted the workflow to pick up where it left off. That got me interested in model routing, local tooling, and making failures easier to diagnose.
-
-I also build for the screen. I use portfolio experiments to see which layouts make technical work easier to understand, and I use contact sheets in video editing to spot bad crops and captions before export.
-
-## Start here
-
-| If you want to… | Try this |
-| --- | --- |
-| Run an agent locally | [M4STCLAW offline quickstart](https://github.com/m4stanuj/M4STCLAW#demos) |
-| See how I test provider failures | [Router conformance tests and cache benchmark](https://github.com/m4stanuj/mast-llm-router/pull/5) |
-| Compare video edits | [KairoCut before and after clips](https://github.com/m4stanuj/kairocut#watch-the-demos) |
-| Review project briefs offline | [LeadSniper review workflow](https://github.com/m4stanuj/LeadSniper/pull/1) |
-
-[Portfolio](https://mast-anuj.pages.dev/) · [LinkedIn](https://in.linkedin.com/in/mast-anuj) · [Build notes](DEVLOG.md)
-
-<details>
-<summary>Current focus, infrastructure and tools</summary>
-
 <p align="center">
   <a href="https://mast-anuj.pages.dev/"><img src="https://img.shields.io/badge/Portfolio-mast--anuj.pages.dev-00FF9D?style=for-the-badge&logo=cloudflare&logoColor=black" alt="Portfolio" /></a>
   <a href="https://in.linkedin.com/in/mast-anuj"><img src="https://img.shields.io/badge/LinkedIn-mast--anuj-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -203,8 +183,6 @@ Areas   : Agents · OSINT · Video · 3D · C++</code></pre>
 ---
 
 ## Ecosystem Architecture
-
-<p align="center"><img src="./assets/mast-universe-orbit.gif" width="90%" alt="M4ST ecosystem overview" /></p>
 
 <p align="center"><img src="./assets/mast-universe-orbit.gif" width="90%" alt="M4ST ecosystem overview" /></p>
 
