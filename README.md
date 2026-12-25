@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/m4stanuj">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,40:00FF9D,100:3B82F6&height=225&section=header&text=M4ST&fontSize=90&fontColor=FFFFFF&animation=fadeIn&fontAlignY=37&desc=Mast%20Anuj%20%C2%B7%20AI%20Systems%20Architect%20%26%20MCP%20Builder&descAlignY=57&descSize=17&descColor=E6EDF3" alt="M4ST · Mast Anuj" width="100%" />
+    <img src="./assets/m4st-hero-banner.svg" alt="M4ST · Mast Anuj — AI Systems Architect &amp; MCP Builder" width="100%" />
   </a>
 </p>
 
@@ -321,4 +321,6 @@ flowchart TB
   <sub><b>Let's build something that doesn't break on rate limits.</b> Open to AI systems collaborations, custom MCP tooling & OSS sprints — <a href="https://x.com/m4stanuj">X</a> · <a href="https://in.linkedin.com/in/mast-anuj">LinkedIn</a> · <a href="https://mast-anuj.pages.dev/">Portfolio</a></sub>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,40:00FF9D,100:3B82F6&height=95&section=footer" width="100%" alt="Footer wave" />
+<p align="center">
+  <img src="./assets/m4st-footer-banner.svg" width="100%" alt="M4ST footer wave" />
+</p>

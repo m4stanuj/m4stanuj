@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100" width="1200" height="100" role="img" aria-label="M4ST footer wave">
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070B12"/>
+      <stop offset="50%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#0B1628"/>
+    </linearGradient>
+    <linearGradient id="fWave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00FF9D" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.40"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.30"/>
+    </linearGradient>
+    <linearGradient id="fWave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00FF9D" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#0EA5E9" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0.60"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="100" rx="12" fill="url(#fBg)"/>
+  <path d="M0,45 C240,10 480,82 740,42 C960,10 1090,65 1200,38 L1200,100 L0,100 Z" fill="url(#fWave1)"/>
+  <path d="M0,62 C280,30 520,90 790,56 C980,32 1100,76 1200,58 L1200,100 L0,100 Z" fill="url(#fWave2)"/>
+  <text x="600" y="84" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#FFFFFF" letter-spacing="2">BUILT BY MAST ANUJ (@M4STANUJ) · CONSUMER HARDWARE · REAL DEPLOYMENTS</text>
+</svg>
